@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeNexus - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- ========== BARRA SUPERIOR (IGUAL A TU DISEÑO) ========== -->
+    <header class="topbar">
+        <div class="logo-container">
+            <img src="Primenexus.png" class="logo-img" alt="PrimeNexus">
+        </div>
+
+        <div class="search-container">
+            <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="text" placeholder="Buscar..." class="search">
+        </div>
+
+        <nav class="nav-icons">
+            <a href="landingPage.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-house"></i></span>
+                <span>Inicio</span>
+            </a>
+            <a href="dashboard.html" class="nav-link active">
+                <span class="icon"><i class="fa-solid fa-chart-line"></i></span>
+                <span>Dashboard</span>
+            </a>
+            <a href="index.html#empleos" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-building"></i></span>
+                <span>Empleos</span>
+            </a>
+            <a href="mensaje.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                <span>Mensajes</span>
+                <span class="badge">2</span>
+            </a>
+            <a href="#" class="nav-link" onclick="toggleNotif()">
+                <span class="icon"><i class="fa-solid fa-bell"></i></span>
+                <span>Notificaciones</span>
+                <span class="badge pulse">5</span>
+            </a>
+            <a href="yo.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-user"></i></span>
+                <span>Yo</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- ========== CONTENEDOR DEL DASHBOARD ========== -->
+    <div class="dashboard-container">
+
+        <h2 class="dashboard-title">📊 DASHBOARD GENERAL</h2>
+
+        <!-- TARJETAS KPI -->
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card">
+                <h3 class="card-title">Proyectos activos</h3>
+                <p class="card-value">26</p>
+                <p class="card-desc">Incluye software, APIs y automatizaciones</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3 class="card-title">Tecnología más usada</h3>
+                <p class="card-value">Python</p>
+                <p class="card-desc">Lenguaje con mayor demanda</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3 class="card-title">Solicitudes este mes</h3>
+                <p class="card-value">38</p>
+                <p class="card-desc">Empresas buscando talento TI</p>
+            </div>
+
+        </div>
+
+        <!-- ========== GRÁFICOS ========== -->
+        <div class="charts-grid">
+
+            <!-- BARRAS -->
+            <div class="chart-box">
+                <h3 class="chart-title">Lenguajes más solicitados</h3>
+                <canvas id="barChart"></canvas>
+            </div>
+
+            <!-- PIE -->
+            <div class="chart-box">
+                <h3 class="chart-title">Modalidad de trabajo</h3>
+                <canvas id="pieChart"></canvas>
+            </div>
+
+            <!-- LÍNEAS -->
+            <div class="chart-box full">
+                <h3 class="chart-title">Postulaciones por mes</h3>
+                <canvas id="lineChart"></canvas>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ========== SCRIPTS DE GRÁFICOS ========== -->
+    <script>
+        // ===== BARRA =====
+        new Chart(document.getElementById("barChart"), {
+            type: "bar",
+            data: {
+                labels: ["Python", "JavaScript", "Java", "SQL", "C#"],
+                datasets: [{
+                    label: "Solicitudes",
+                    data: [58, 49, 42, 37, 25],
+                    borderWidth: 1
+                }]
+            },
+            options: { responsive: true }
+        });
+
+        // ===== PIE =====
+        new Chart(document.getElementById("pieChart"), {
+            type: "pie",
+            data: {
+                labels: ["Remoto", "Híbrido", "Presencial"],
+                datasets: [{
+                    data: [65, 25, 10]
+                }]
+            }
+        });
+
+        // ===== LÍNEA =====
+        new Chart(document.getElementById("lineChart"), {
+            type: "line",
+            data: {
+                labels: ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sept", "Oct", "Nov", "Dic"],
+                datasets: [{
+                    label: "Postulaciones",
+                    data: [24, 28, 19, 30, 29, 20, 29, 38, 36, 32, 38],
+                    tension: 0.6
+                }]
+            }
+        });
+    </script>
+
+</body>
+
+</html>

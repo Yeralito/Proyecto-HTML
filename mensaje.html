@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeNexus - Mensajes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="topbar">
+        <div class="logo-container">
+            <img src="Primenexus.png" class="logo-img" alt="PrimeNexus">
+        </div>
+
+        <div class="search-container">
+            <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="text" placeholder="Buscar..." class="search">
+        </div>
+
+        <nav class="nav-icons">
+            <a href="landingPage.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-house"></i></span>
+                <span>Inicio</span>
+            </a>
+            <a href="dashboard.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-chart-line"></i></span>
+                <span>Dashboard</span>
+            </a>
+            <a href="index.html#empleos" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-building"></i></span>
+                <span>Empleos</span>
+            </a>
+            <a href="mensaje.html" class="nav-link active">
+                <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                <span>Mensajes</span>
+                <span class="badge">2</span>
+            </a>
+            <a href="#" class="nav-link" onclick="toggleNotif()">
+                <span class="icon"><i class="fa-solid fa-bell"></i></span>
+                <span>Notificaciones</span>
+                <span class="badge pulse">5</span>
+            </a>
+            <a href="yo.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-user"></i></span>
+                <span>Yo</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- ========== POPUP NOTIFICACIONES ========== -->
+    <div id="notifPopup" class="notif-popup">
+        <div class="notif-header">
+            <h3>🔔 Notificaciones</h3>
+            <button class="close-btn" onclick="toggleNotif()">✕</button>
+        </div>
+
+        <div class="notif-section">
+            <h4>⭐ Novedades</h4>
+            <div class="notif-card">
+                <span class="dot"></span>
+                <div class="notif-content">
+                    <p><b>Consejos para impulsar tu carrera</b><br> Recomendaciones profesionales.</p>
+                    <span class="time">Hace 2 horas</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== LAYOUT PRINCIPAL ========== -->
+    <div class="layout">
+
+        <!-- ======= SIDEBAR IZQUIERDA ======= -->
+        <aside class="left-sidebar">
+            <div class="profile-card">
+                <div class="profile-banner"></div>
+                <div class="profile-circle">F</div>
+                <h3>FERNANDO</h3>
+                <p>Lima Metropolitana</p>
+            </div>
+
+            <div class="extra-box">
+                <div class="box-icon">💬</div>
+                <h4>Mensajes</h4>
+                <p>Conecta con tus reclutadores y contactos.</p>
+            </div>
+        </aside>
+
+        <!-- ======= SECCIÓN CENTRAL: CHAT ======= -->
+        <main class="feed">
+
+            <div class="messages-container">
+
+                <!-- Lista de conversaciones -->
+                <div class="messages-sidebar">
+                    <h3>Mensajes</h3>
+                    <input type="text" placeholder="Buscar mensaje..." class="search-messages">
+
+                    <div class="conversation active" data-user="Leo Messi">
+                        <img src="img/messi.png">
+                        <div>
+                            <h4>Leo Messi</h4>
+                            <p>Ya casi termino el proyect</p>
+                        </div>
+                    </div>
+
+                    <div class="conversation" data-user="María López">
+                        <img src="img/anto.png">
+                        <div>
+                            <h4>María López</h4>
+                            <p>¿Te llegó mi propuesta?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat -->
+                <div class="messages-chat">
+                    <div class="chat-header">
+                        <img src="img/messi.png" id="chat-img">
+                        <h3 id="chat-name">Leo Messi</h3>
+                    </div>
+
+                    <div class="chat-body">
+                        <div class="msg received">Hola Yeral</div>
+                        <div class="msg sent">Ya casi termino el proyecto</div>
+                    </div>
+
+                    <div class="chat-input">
+                        <input id="chatText" type="text" placeholder="Escribe un mensaje...">
+                        <button id="sendBtn">Enviar</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+
+        <!-- ======= SIDEBAR DERECHA ======= -->
+        <aside class="right-sidebar">
+            <div class="promo-box">
+                <div class="promo-icon">📬</div>
+                <h3>Tus conversaciones</h3>
+                <p>Mantén contacto directo con empresas.</p>
+                <button class="promo-btn">Ver más</button>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- ========== JS OPTIMIZADO ========== -->
+    <script>
+        function toggleNotif() {
+            const popup = document.getElementById("notifPopup");
+            popup.style.display = popup.style.display === "block" ? "none" : "block";
+        }
+
+        // ========= CAMBIO DE USUARIO EN LA LISTA =========
+        document.querySelectorAll(".conversation").forEach(conv => {
+            conv.addEventListener("click", function () {
+                document.querySelectorAll(".conversation").forEach(c => c.classList.remove("active"));
+                this.classList.add("active");
+
+                const name = this.querySelector("h4").innerText;
+                const img = this.querySelector("img").src;
+
+                document.getElementById("chat-name").innerText = name;
+                document.getElementById("chat-img").src = img;
+            });
+        });
+
+        // ========= CHAT (Enviar mensaje) =========
+        const input = document.getElementById("chatText");
+        const button = document.getElementById("sendBtn");
+        const chatBody = document.querySelector(".chat-body");
+
+        function enviarMensaje() {
+            const text = input.value.trim();
+            if (!text) return;
+
+            const msg = document.createElement("div");
+            msg.classList.add("msg", "sent");
+            msg.innerText = text;
+
+            chatBody.appendChild(msg);
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            input.value = "";
+        }
+
+        button.addEventListener("click", enviarMensaje);
+
+        input.addEventListener("keydown", e => {
+            if (e.key === "Enter") {
+                e.preventDefault();
+                enviarMensaje();
+            }
+        });
+    </script>
+
+</body>
+
+</html>

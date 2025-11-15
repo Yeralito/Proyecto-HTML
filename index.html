@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeNexus - Conectando Talento</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ========== HEADER CON EFECTOS ========== -->
+    <header class="topbar">
+        <div class="logo-container">
+            <!-- LOGO MÁS GRANDE -->
+            <img src="Primenexus.png" class="logo-img" alt="PrimeNexus">
+        </div>
+        <div class="search-container">
+            <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="text" placeholder="Buscar empleos, empresas, habilidades..." class="search">
+        </div>
+        <nav class="nav-icons">
+            <!-- OPCIONES MÁS LLAMATIVAS CON ICONOS -->
+            <a href="landingPage.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-house"></i></span>
+                <span>Inicio</span>
+            </a>
+            <a href="dashboard.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-chart-line"></i></span>
+                <span>Dashboard</span>
+            </a>
+            <a href="#empleos" class="nav-link active">
+                <span class="icon"><i class="fa-solid fa-building"></i></span>
+                <span>Empleos</span>
+            </a>
+            <a href="mensaje.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                <span>Mensajes</span>
+                <span class="badge">2</span>
+            </a>
+            <a href="#" class="nav-link" onclick="toggleNotif()">
+                <span class="icon"><i class="fa-solid fa-bell"></i></span>
+                <span>Notificaciones</span>
+                <span class="badge pulse">5</span>
+            </a>
+            <a href="yo.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-user"></i></span>
+                <span>Yo</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- ========== POPUP DE NOTIFICACIONES ========== -->
+    <div id="notifPopup" class="notif-popup">
+        <div class="notif-header">
+            <h3>🔔 Notificaciones</h3>
+            <button class="close-btn" onclick="toggleNotif()">✕</button>
+        </div>
+
+        <div class="notif-section">
+            <h4>⭐ Novedades</h4>
+            <div class="notif-card">
+                <span class="dot"></span>
+                <div class="notif-content">
+                    <p><b>Consejos para impulsar tu carrera</b><br>
+                        Nueva sección con tips profesionales disponibles.</p>
+                    <span class="time">Hace 2 horas</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="notif-section">
+            <h4>📢 Avisos</h4>
+
+            <div class="notif-card">
+                <span class="dot"></span>
+                <div class="notif-content">
+                    <p><b>Encuentra empleo más fácil</b><br>
+                        Descarga la APP de PrimeNexus.</p>
+                    <span class="time">Hace 1 día</span>
+                </div>
+                <span class="close-x" onclick="this.parentElement.remove()">✕</span>
+            </div>
+
+            <div class="notif-card">
+                <span class="dot"></span>
+                <div class="notif-content">
+                    <p><b>Guía de carrera personalizada</b><br>
+                        Planifica tus objetivos profesionales.</p>
+                    <span class="time">Hace 3 días</span>
+                </div>
+                <span class="close-x" onclick="this.parentElement.remove()">✕</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== LAYOUT EXTENDIDO ========== -->
+    <div class="layout">
+
+        <!-- ========== BARRA IZQUIERDA ========== -->
+        <aside class="left-sidebar">
+            <div class="profile-card">
+                <div class="profile-banner"></div>
+                <div class="profile-circle">F</div>
+                <h3>FERNANDO</h3>
+                <p>Área metropolitana de Lima</p>
+                <div class="profile-stats">
+                    <div class="stat">
+                        <strong>120</strong>
+                        <span>Conexiones</span>
+                    </div>
+                    <div class="stat">
+                        <strong>15</strong>
+                        <span>Postulaciones</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="extra-box">
+                <div class="box-icon">🔖</div>
+                <h4>Búsquedas guardadas</h4>
+                <p>Guarda búsquedas para recibir alertas de nuevas oportunidades</p>
+                <button class="box-btn">+ Crear búsqueda</button>
+            </div>
+
+            <div class="extra-box">
+                <div class="box-icon">🔔</div>
+                <h4>Alertas de empleo</h4>
+                <p>Recibe notificaciones de empleos que coincidan con tu perfil</p>
+                <button class="box-btn">Activar alertas</button>
+            </div>
+        </aside>
+
+        <!-- ========== SECCIÓN PRINCIPAL: EMPLEOS ========== -->
+        <main id="empleos" class="feed">
+
+            <div class="feed-header">
+                <h2 class="section-title">💼 Empleos recomendados para ti</h2>
+                <div class="filters">
+                    <button class="filter-btn active">Todos</button>
+                    <button class="filter-btn">Remoto</button>
+                    <button class="filter-btn">Híbrido</button>
+                    <button class="filter-btn">Presencial</button>
+                </div>
+            </div>
+
+            <div class="job-card featured">
+                <span class="featured-badge">⭐ Destacado</span>
+                <div class="job-header">
+                    <div class="company-logo" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <img src="img/front.jpg" alt="Nestlé" class="company-img">
+                    </div>
+                    <div class="job-info">
+                        <h3>Desarrollador Frontend Senior</h3>
+                        <p class="company">NexTech Solutions • Lima, Perú • 💰 S/. 5,000 - 7,000</p>
+                    </div>
+                </div>
+                <div class="job-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">TypeScript</span>
+                    <span class="tag">Remoto</span>
+                </div>
+                <p class="job-desc">Buscamos un desarrollador con experiencia en HTML, CSS, JavaScript y React.
+                    Excelente oportunidad de crecimiento en equipo innovador.</p>
+                <div class="job-footer">
+                    <span class="job-time">⏱️ Publicado hace 2 horas</span>
+                    <button class="apply-btn">Solicitar empleo →</button>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="company-logo" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <img src="img/man.jpg" alt="Man" class="company-img">
+                    </div>
+                    <div class="job-info">
+                        <h3>Analista de Datos</h3>
+                        <p class="company">DataCorp • Remoto • 💰 S/. 4,500 - 6,500</p>
+                    </div>
+                </div>
+                <div class="job-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">Power BI</span>
+                </div>
+                <p class="job-desc">Trabajo 100% remoto. Experiencia con Python, SQL y Power BI. Únete a equipo
+                    internacional.</p>
+                <div class="job-footer">
+                    <span class="job-time">⏱️ Publicado hace 5 horas</span>
+                    <button class="apply-btn">Solicitar empleo →</button>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="company-logo" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <img src="img/mujer.jpg" alt="Mujer" class="company-img">
+                    </div>
+                    <div class="job-info">
+                        <h3>Ingeniero de Software</h3>
+                        <p class="company">SoftLogic • Arequipa, Perú • 💰 S/. 5,500 - 8,000</p>
+                    </div>
+                </div>
+                <div class="job-tags">
+                    <span class="tag">Java</span>
+                    <span class="tag">Spring Boot</span>
+                    <span class="tag">Híbrido</span>
+                </div>
+                <p class="job-desc">Oportunidad para desarrolladores con experiencia en Java y Spring Boot.
+                    Proyectos
+                    innovadores en sector financiero.</p>
+                <div class="job-footer">
+                    <span class="job-time">⏱️ Publicado hace 1 día</span>
+                    <button class="apply-btn">Solicitar empleo →</button>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="company-logo" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <img src="img/men.jpg" alt="Men" class="company-img">
+                    </div>
+                    <div class="job-info">
+                        <h3>Diseñador UX/UI</h3>
+                        <p class="company">Creative Digital • Lima, Perú • 💰 S/. 4,000 - 6,000</p>
+                    </div>
+                </div>
+                <div class="job-tags">
+                    <span class="tag">Figma</span>
+                    <span class="tag">Adobe XD</span>
+                    <span class="tag">Presencial</span>
+                </div>
+                <p class="job-desc">Buscamos diseñador con portfolio sólido. Experiencia en Figma, Adobe XD y
+                    metodologías ágiles.</p>
+                <div class="job-footer">
+                    <span class="job-time">⏱️ Publicado hace 2 días</span>
+                    <button class="apply-btn">Solicitar empleo →</button>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- ========== BARRA DERECHA CON EMPRESAS ========== -->
+        <aside class="right-sidebar">
+
+            <!-- SECCIÓN DE EMPRESAS QUE CONTRATAN -->
+            <div class="ad-box">
+                <h3> Empresas que están contratando</h3>
+                <p class="ad-subtitle">Conecta con las mejores empresas del país</p>
+
+                <!-- EMPRESA 1 - AQUÍ PUEDES CAMBIAR LA IMAGEN -->
+                <div class="company-item">
+                    <img src="img/nestle.png" alt="Nestlé" class="company-img">
+                    <div class="company-details">
+                        <h4>Nestlé Perú</h4>
+                        <p>25 empleos activos</p>
+                    </div>
+                    <button class="follow-btn">+ Seguir</button>
+                </div>
+
+                <!-- EMPRESA 2 - CAMBIA EL SRC POR TU IMAGEN -->
+                <div class="company-item">
+                    <img src="img/alicorp.png" alt="alicorp" class="company-img">
+                    <div class="company-details">
+                        <h4>Alicorp</h4>
+                        <p>18 empleos activos</p>
+                    </div>
+                    <button class="follow-btn">+ Seguir</button>
+                </div>
+
+                <!-- EMPRESA 3 - CAMBIA EL SRC POR TU IMAGEN -->
+                <div class="company-item">
+                    <img src="img/molitalia.png" alt="molitalia" class="company-img">
+                    <div class="company-details">
+                        <h4>Molitalia</h4>
+                        <p>32 empleos activos</p>
+                    </div>
+                    <button class="follow-btn">+ Seguir</button>
+                </div>
+
+                <!-- EMPRESA 4 - CAMBIA EL SRC POR TU IMAGEN -->
+                <div class="company-item">
+                    <img src="img/bcp.jpg" alt="BCP" class="company-img">
+                    <div class="company-details">
+                        <h4>Banco BCP</h4>
+                        <p>45 empleos activos</p>
+                    </div>
+                    <button class="follow-btn">+ Seguir</button>
+                </div>
+
+                <!-- EMPRESA 5 - CAMBIA EL SRC POR TU IMAGEN -->
+                <div class="company-item">
+                    <img src="img/upn.png" alt="upn" class="company-img">
+                    <div class="company-details">
+                        <h4>UPN</h4>
+                        <p>22 empleos activos</p>
+                    </div>
+                    <button class="follow-btn">+ Seguir</button>
+                </div>
+
+                <a href="#" class="see-more">Ver todas las empresas →</a>
+            </div>
+
+            <!-- BANNER PROMOCIONAL -->
+            <div class="promo-box">
+                <div class="promo-icon">🚀</div>
+                <h3>Impulsa tu carrera</h3>
+                <p>Accede a cursos premium y certificaciones reconocidas</p>
+                <button class="promo-btn">Explorar cursos</button>
+            </div>
+
+            <!-- FOOTER LINKS -->
+            <div class="footer-links">
+                <a href="#">Acerca de</a>
+                <a href="#">Centro de ayuda</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Términos</a>
+                <a href="#">Accesibilidad</a>
+                <a href="#">Publicidad</a>
+                <a href="#">Empresas</a>
+                <a href="#">Soluciones</a>
+            </div>
+
+            <div class="copyright">
+                <p>© 2025 PrimeNexus Corporation</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <script>
+        function toggleNotif() {
+            const popup = document.getElementById("notifPopup");
+            popup.style.display = (popup.style.display === "block") ? "none" : "block";
+        }
+
+        // Cerrar popup al hacer clic fuera
+        document.addEventListener('click', function (event) {
+            const popup = document.getElementById("notifPopup");
+            const isClickInside = popup.contains(event.target) ||
+                event.target.getAttribute('onclick') === 'toggleNotif()' ||
+                event.target.closest('[onclick="toggleNotif()"]');
+
+            if (!isClickInside && popup.style.display === 'block') {
+                popup.style.display = 'none';
+            }
+        });
+
+        // Filtros de empleos
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

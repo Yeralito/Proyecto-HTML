@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil - PrimeNexus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ========== HEADER CONSISTENTE CON INDEX ========== -->
+    <header class="topbar">
+        <div class="logo-container">
+            <img src="Primenexus.png" class="logo-img" alt="PrimeNexus">
+        </div>
+        <div class="search-container">
+            <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="text" placeholder="Buscar en mi perfil..." class="search">
+        </div>
+        <nav class="nav-icons">
+            <a href="landingPage.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-house"></i></span>
+                <span>Inicio</span>
+            </a>
+            <a href="dashboard.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-chart-line"></i></span>
+                <span>Dashboard</span>
+            </a>
+            <a href="index.html#empleos" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-building"></i></span>
+                <span>Empleos</span>
+            </a>
+            <a href="mensaje.html" class="nav-link">
+                <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                <span>Mensajes</span>
+            </a>
+            <a href="yo.html" class="nav-link active">
+                <span class="icon"><i class="fa-solid fa-user"></i></span>
+                <span>Mi Perfil</span>
+            </a>
+            
+        </nav>
+    </header>
+
+
+
+
+
+    <!-- ========== BANNER PROFESIONAL ========== -->
+    <header class="profile-banner-section">
+
+        <a href="index.html#empleos" class="back-btn-modern">
+            ← Volver a empleos
+        </a>
+
+        <div class="banner-background"></div>
+
+        <div class="profile-banner-content">
+
+            <!-- FOTO CENTRADA -->
+            <div class="profile-avatar-centered">
+                <img src="img/fperfil.jpg" alt="Foto de perfil" class="profile-photo">
+            </div>
+
+            <!-- INFO CENTRADA -->
+            <div class="profile-info">
+
+                <h1 class="profile-name">Fernando García López</h1>
+
+                <p class="career-title">
+                    Ingeniero de Sistemas | Desarrollador Full Stack | Especialista en Cloud
+                </p>
+
+                <div class="profile-badges">
+                    <span class="badge-item">📍 Lima, Perú</span>
+                    <span class="badge-item">🔗 500+ conexiones</span>
+                    <span class="badge-item">✅ Disponible para trabajar</span>
+                </div>
+
+                <div class="profile-actions">
+                    <button class="btn-primary">📧 Enviar mensaje</button>
+                    <button class="btn-secondary">⭐ Recomendar</button>
+                    <button class="btn-secondary">📤 Compartir perfil</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+
+
+
+
+
+    <!-- ========== NAVEGACIÓN DEL PERFIL ========== -->
+    <nav class="profile-menu">
+        <a href="#sobre-mi" class="menu-item active-menu">
+            <span class="menu-icon"><i class="fa-solid fa-id-card"></i></span>
+            Sobre mí
+        </a>
+        <a href="#experiencia" class="menu-item">
+            <span class="menu-icon"><i class="fa-solid fa-briefcase"></i></span>
+            Experiencia
+        </a>
+        <a href="#habilidades" class="menu-item">
+            <span class="menu-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+            Habilidades
+        </a>
+        <a href="#proyectos" class="menu-item">
+            <span class="menu-icon"><i class="fa-solid fa-diagram-project"></i></span>
+            Proyectos
+        </a>
+        <a href="#contacto" class="menu-item">
+            <span class="menu-icon"><i class="fa-solid fa-phone"></i></span>
+            Contacto
+        </a>
+        <a href="#video" class="menu-item">
+            <span class="menu-icon"><i class="fa-solid fa-id-card"></i></span>
+            Presentación
+        </a>
+    </nav>
+
+    <!-- ========== CONTENIDO DEL PERFIL ========== -->
+    <div class="profile-container">
+
+        <!-- SECCIÓN SOBRE MI -->
+        <section id="sobre-mi" class="profile-section">
+            <div class="section-header">
+                <h2>👨‍💻 Sobre mí</h2>
+                <button class="edit-btn"><i class="fa-solid fa-pen"></i>
+                    Editar</button>
+            </div>
+            <div class="section-content">
+                <p class="intro-text">
+                    Profesional en Ingeniería de Sistemas con <strong>más de 5 años de experiencia</strong> en
+                    desarrollo web,
+                    análisis de datos y soluciones tecnológicas modernas. Apasionado por crear aplicaciones
+                    funcionales, escalables y optimizadas que resuelven problemas reales de negocio.
+                </p>
+                <p class="intro-text">
+                    Mi enfoque está en escribir código limpio, implementar mejores prácticas y trabajar
+                    colaborativamente en equipos ágiles. Busco constantemente aprender nuevas tecnologías
+                    y metodologías para mantenerme actualizado en un campo en constante evolución.
+                </p>
+
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-flask"></i></div>
+                        <h4>Especialización</h4>
+                        <p>Full Stack Development & Cloud Architecture</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-medal"></i></div>
+                        <h4>Logros</h4>
+                        <p>15+ proyectos exitosos entregados</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h4>Educación</h4>
+                        <p>Ing. Sistemas + Certificaciones AWS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCIA LABORAL -->
+        <section id="experiencia" class="profile-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-building"></i> Experiencia Laboral</h2>
+                <button class="edit-btn"><i class="fa-solid fa-pen"></i>
+                    Editar</button>
+            </div>
+            <div class="section-content">
+
+                <div class="experience-card">
+                    <div class="exp-header">
+                        <div class="company-logo-exp"
+                            style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">NT</div>
+                        <div class="exp-info">
+                            <h3>Desarrollador Full Stack Senior</h3>
+                            <p class="company-name">🏢 NexTech Solutions</p>
+                            <p class="exp-duration">📅 Enero 2022 - Actualidad · 3 años</p>
+                            <p class="exp-location">📍 Lima, Perú · Híbrido</p>
+                        </div>
+                    </div>
+                    <div class="exp-description">
+                        <ul>
+                            <li> Desarrollo de aplicaciones web escalables con <strong>React, Node.js y
+                                    PostgreSQL</strong></li>
+                            <li> Implementación de arquitectura de microservicios en <strong>AWS</strong> (EC2, S3,
+                                Lambda)</li>
+                            <li> Liderazgo técnico de equipo de 4 desarrolladores junior</li>
+                            <li> Reducción del tiempo de carga de aplicaciones en un <strong>40%</strong> mediante
+                                optimización</li>
+                            <li> Implementación de seguridad OAuth2 y JWT para autenticación</li>
+                        </ul>
+                        <div class="exp-skills">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="exp-header">
+                        <div class="company-logo-exp"
+                            style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">DC</div>
+                        <div class="exp-info">
+                            <h3>Desarrollador Web</h3>
+                            <p class="company-name">🏢 DataCorp Solutions</p>
+                            <p class="exp-duration">📅 Marzo 2020 - Diciembre 2021 · 1 año 10 meses</p>
+                            <p class="exp-location">📍 Remoto</p>
+                        </div>
+                    </div>
+                    <div class="exp-description">
+                        <ul>
+                            <li> Desarrollo de dashboards interactivos con <strong>Vue.js y D3.js</strong></li>
+                            <li> Integración con APIs RESTful y bases de datos <strong>MySQL</strong></li>
+                            <li> Implementación de pruebas automatizadas con <strong>Jest y Cypress</strong></li>
+                            <li> Colaboración con equipos de diseño para crear interfaces modernas y accesibles</li>
+                            <li> Mejora del rendimiento de queries SQL en un <strong>60%</strong></li>
+                        </ul>
+                        <div class="exp-skills">
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">D3.js</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Jest</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="exp-header">
+                        <div class="company-logo-exp"
+                            style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">TS</div>
+                        <div class="exp-info">
+                            <h3>Analista TI Junior</h3>
+                            <p class="company-name">🏢 TechStart Peru</p>
+                            <p class="exp-duration">📅 Junio 2019 - Febrero 2020 · 9 meses</p>
+                            <p class="exp-location">📍 Lima, Perú · Presencial</p>
+                        </div>
+                    </div>
+                    <div class="exp-description">
+                        <ul>
+                            <li> Optimización de procesos internos mediante automatización con <strong>Python</strong>
+                            </li>
+                            <li> Desarrollo de reportes técnicos y documentación de sistemas</li>
+                            <li> Soporte en migración de sistemas legacy a nuevas plataformas cloud</li>
+                            <li> Mantenimiento y actualización de bases de datos corporativas</li>
+                        </ul>
+                        <div class="exp-skills">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">Excel</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades" class="profile-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-wand-magic-sparkles"></i> Habilidades Técnicas</h2>
+                <button class="edit-btn"><i class="fa-solid fa-pen"></i>
+                    Editar</button>
+            </div>
+            <div class="section-content">
+
+                <div class="skills-category">
+                    <h4> Frontend Development</h4>
+                    <div class="skills-grid">
+                        <div class="skill-item advanced">
+                            <span class="skill-name">HTML5</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item advanced">
+                            <span class="skill-name">CSS3</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item advanced">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item advanced">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item intermediate">
+                            <span class="skill-name">Vue.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h4> Backend Development</h4>
+                    <div class="skills-grid">
+                        <div class="skill-item advanced">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item advanced">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item intermediate">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 78%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item advanced">
+                            <span class="skill-name">Spring Boot</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h4> Bases de Datos</h4>
+                    <div class="skills-grid">
+                        <div class="skill-item advanced">
+                            <span class="skill-name">SQL / PostgreSQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item advanced">
+                            <span class="skill-name">MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item intermediate">
+                            <span class="skill-name">Redis</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h4> Cloud & DevOps</h4>
+                    <div class="skills-grid">
+                        <div class="skill-item advanced">
+                            <span class="skill-name">AWS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 83%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item advanced">
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item advanced">
+                            <span class="skill-name">Git</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item intermediate">
+                            <span class="skill-name">CI/CD</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-badges">
+                    <h4 style="margin-bottom: 16px;">🏅 Certificaciones</h4>
+                    <div class="badges-grid">
+                        <div class="cert-badge">
+                            <span class="cert-icon">☁️</span>
+                            <span>AWS Certified Developer</span>
+                        </div>
+                        <div class="cert-badge">
+                            <span class="cert-icon">⚛️</span>
+                            <span>React Professional</span>
+                        </div>
+                        <div class="cert-badge">
+                            <span class="cert-icon">🐍</span>
+                            <span>Python Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="profile-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-diagram-project"></i> Proyectos Destacados</h2>
+                <button class="edit-btn"><i class="fa-solid fa-pen"></i>
+                    Editar</button>
+            </div>
+            <div class="section-content">
+
+                <div class="project-card featured-project">
+                    <span class="project-badge">⭐ Destacado</span>
+                    <div class="project-header">
+                        <div class="project-icon">🛒</div>
+                        <div class="project-info">
+                            <h3>Sistema de Gestión de Ventas Empresarial</h3>
+                            <p class="project-meta">🗓️ 2023 · 👥 Equipo de 3 personas</p>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        Sistema completo desarrollado en <strong>Java con Spring Boot</strong> para gestión de
+                        inventarios,
+                        reportes de ventas y control financiero. Implementación de roles y permisos, generación
+                        de reportes PDF y Excel, y dashboard analítico con gráficos en tiempo real.
+                    </p>
+                    <div class="project-features">
+                        <span>✅ Módulo de inventarios</span>
+                        <span>✅ Reportes automáticos</span>
+                        <span>✅ Dashboard en tiempo real</span>
+                        <span>✅ Control de roles</span>
+                    </div>
+                    <div class="project-tech">
+                        <strong>Tecnologías:</strong>
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Spring Boot</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Thymeleaf</span>
+                        <span class="tech-tag">Chart.js</span>
+                    </div>
+                    <div class="project-links">
+                        <button class="project-btn">🔗 Ver proyecto</button>
+                        <button class="project-btn-outline">💻 Ver código</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">💼</div>
+                        <div class="project-info">
+                            <h3>Plataforma Web de Portafolio Profesional</h3>
+                            <p class="project-meta">🗓️ 2024 · 👤 Proyecto personal</p>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        Sitio web moderno y responsive para mostrar experiencia profesional con animaciones suaves,
+                        diseño minimalista y optimización SEO. Incluye sistema de contacto y blog integrado.
+                    </p>
+                    <div class="project-tech">
+                        <strong>Tecnologías:</strong>
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">React</span>
+                    </div>
+                    <div class="project-links">
+                        <button class="project-btn">🔗 Ver proyecto</button>
+                        <button class="project-btn-outline">💻 Ver código</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">📊</div>
+                        <div class="project-info">
+                            <h3>Dashboard Analítico de Datos</h3>
+                            <p class="project-meta">🗓️ 2023 · 👥 DataCorp Solutions</p>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        Aplicación de visualización de datos con gráficos interactivos y reportes en tiempo real.
+                        Procesamiento de grandes volúmenes de datos con optimización de queries.
+                    </p>
+                    <div class="project-tech">
+                        <strong>Tecnologías:</strong>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">D3.js</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <button class="project-btn">🔗 Ver proyecto</button>
+                        <button class="project-btn-outline">💻 Ver código</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="profile-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-phone"></i> Información de Contacto</h2>
+                <button class="edit-btn"><i class="fa-solid fa-pen"></i>
+                    Editar</button>
+            </div>
+            <div class="section-content">
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a>fernando.garcia@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div class="contact-details">
+                            <h4>LinkedIn</h4>
+                            <a target="_blank">linkedin.com/in/fernandogarcia</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h4>Teléfono</h4>
+                            <a>+51 987 654 321</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div class="contact-details">
+                            <h4>GitHub</h4>
+                            <a target="_blank">github.com/fernandogarcia</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🐦</div>
+                        <div class="contact-details">
+                            <h4>Twitter</h4>
+                            <a target="_blank">@fernandogarcia</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Ubicación</h4>
+                            <p>Lima, Perú</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+    <!-- ===== VIDEO DE PRESENTACIÓN ===== -->
+    <section id="video" class="profile-section">
+        <div class="section-header">
+            <h2><i class="fa-solid fa-video"></i> Video de Presentación</h2>
+            <button class="edit-btn"><i class="fa-solid fa-pen"></i> Editar</button>
+        </div>
+
+        <div class="section-content">
+            <p class="intro-text">
+                En este video explico mi experiencia, mis habilidades y mi perfil profesional.
+            </p>
+
+            <div class="video-container" style="display:flex; justify-content:center; margin-top:20px;">
+                <video width="850" controls style="border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.15);">
+                    <source src="Ingeniero de Sistemas Experto.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="profile-footer">
+        <p>© 2025 Fernando García – Portafolio Profesional</p>
+        <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-gitHub"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        // Menú activo al hacer scroll
+        const menuItems = document.querySelectorAll('.menu-item');
+        const sections = document.querySelectorAll('.profile-section');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            menuItems.forEach(item => {
+                item.classList.remove('active-menu');
+                if (item.getAttribute('href').substring(1) === current) {
+                    item.classList.add('active-menu');
+                }
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
